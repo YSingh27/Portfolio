@@ -52,7 +52,8 @@ export default function Home() {
   name: "${profile.name.split(" ")[0]}",
   role: "${profile.role}",
   location: "${profile.location}",
-  openToWork: true,
+  experience: "2.5+ years",
+  focus: ["AI agents", "LLM evals", "RAG"],
 };`}
               </pre>
             </div>
