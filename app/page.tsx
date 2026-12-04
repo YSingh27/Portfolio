@@ -1,6 +1,7 @@
 import { profile, projects, experience, skills } from "@/data/portfolio";
 import Typewriter from "@/components/Typewriter";
 import Nav from "@/components/Nav";
+import Year from "@/components/Year";
 
 function SectionTitle({ n, title }: { n: string; title: string }) {
   return (
@@ -133,7 +134,7 @@ export default function Home() {
         </section>
       </main>
       <footer className="mono muted small">
-        Built with Next.js by {profile.name} · {new Date().getFullYear()}
+        Built with Next.js by {profile.name} · <Year fallback={new Date().getFullYear()} />
       </footer>
     </>
   );

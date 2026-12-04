@@ -3,6 +3,33 @@
 //  the site — no need to touch the components.
 // ─────────────────────────────────────────────────────────────
 
+// Absolute base URL, needed for canonical links and absolute OG image URLs.
+// Vercel sets VERCEL_PROJECT_PRODUCTION_URL on every deploy, so this is correct
+// automatically. Set NEXT_PUBLIC_SITE_URL once a custom domain is attached.
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+
+// Shown as chips on the social share card (components/og.tsx). Kept short:
+// four is what fits on one line at 1200px.
+export const ogHighlights = ["AI Agents", "LLM Evals", "RAG", "Multi-Agent"];
+
+// Search keywords for <meta name="keywords">.
+export const keywords = [
+  "AI Software Engineer",
+  "AI Agents",
+  "Multi-Agent Systems",
+  "LLM Evaluation",
+  "LLM-as-Judge",
+  "RAG",
+  "Prompt Engineering",
+  "RLHF",
+  "Python",
+  "Yuvraj Singh Chandrawat",
+];
+
 export const profile = {
   name: "Yuvraj Singh Chandrawat",
   handle: "yuvraj",
