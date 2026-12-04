@@ -80,11 +80,11 @@ section { padding: 100px 0; }
 .btn.small { padding: 6px 14px; font-size: 0.8rem; color: var(--accent) !important; }
 
 /* Hero */
-.hero { min-height: calc(100vh - 70px); display: flex; flex-direction: column; justify-content: center; gap: 14px; padding-top: 0; }
-.hero h1 { font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.05; letter-spacing: -0.03em; }
+.hero { min-height: calc(100vh - 70px); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 14px; padding-top: 0; }
+.hero h1 { font-size: clamp(1.4rem, 7.2vw, 4.4rem); line-height: 1.05; letter-spacing: -0.03em; white-space: nowrap; }
 .hero h3 { font-size: clamp(1.2rem, 3.5vw, 2rem); color: var(--muted); font-weight: 400; }
-.hero .lead { max-width: 540px; color: var(--muted); font-size: 1.1rem; }
-.hero-actions { display: flex; gap: 14px; margin-top: 24px; flex-wrap: wrap; }
+.hero .lead { max-width: 580px; margin: 0 auto; color: var(--muted); font-size: 1.1rem; }
+.hero-actions { display: flex; justify-content: center; gap: 14px; margin-top: 24px; flex-wrap: wrap; }
 .typeline { display: inline-flex; align-items: baseline; max-width: 100%; }
 .typeline-text {
   display: inline-block;
